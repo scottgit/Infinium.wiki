@@ -1,13 +1,33 @@
 1. ### Hosting on Heroku
-2. ### Stories
-   * Create
-   * Find
-   * Edit
-   * Delete
-3. ### Comments on Stories
-4. ### Followers
+2. ### Users
+   * Sign up, sign in, log out, delete account
+      * Allow multiple of the same user name
+      * Unique email
+   * Demo guest login to try the site out
+   * Only logged in users can write/post stories, comment, like, or follow
+   * Users who choose to author stories have two public profile pages
+      * About: Picture, name, brief description, member since date, number following
+      * Follow: only if a published story, shows listing of that user's stories
+3. ### Stories
+   * Logged in users can create, edit, delete their own stories, which contain
+      * Title
+      * Subtitle(?)
+      * Author pic, name
+      * Publication date
+      * Approx. read time
+      * Social media links
+   * Home page lists latest and top stories
+   * All people can read stories
+4. ### Comments on Stories
+   * Logged in users can create, edit, delete(?) comments
+   * 
+5. ### Followers
    * Follow writers
-   * Follow stories
-   * Feed for followed stories
    * Feed for followed writers
-5. ### Likes
+6. ### Likes
+   * Logged in users can like stories
+   * Stories display a like count
+7. ### Production README
+
+Bonus Features (need link to another page)
+  
