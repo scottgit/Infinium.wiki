@@ -14,13 +14,13 @@
       * Subtitle(?)
       * Author pic, name
       * Publication date
-      * Approx. read time
+      * Approx. read time(based off of story length)
       * Social media links
    * Home page lists latest and top stories
    * All people can read stories
 4. ### Comments on Stories
-   * Logged in users can create, edit, delete(?) comments
-   * 
+   * Logged in users can create, edit, delete comments
+   * reply to other comments (optional)
 5. ### Followers
    * Follow writers
    * Feed for followed writers
