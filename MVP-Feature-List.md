@@ -20,7 +20,6 @@
    * All people can read stories
 ### 4. Comments on Stories
    * Logged in users can create, edit, delete comments
-   * Reply to other comments (optional)
 ### 5. Followers
    * Follow writers
    * Feed for followed writers
@@ -29,5 +28,5 @@
    * Stories display a like count
 ### 7. Production README
 
-Bonus Features (need link to another page)
+[Bonus Features](https://github.com/scottgit/Infinium/wiki/Bonus-Features-Under-Considertation)
   
