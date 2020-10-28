@@ -20,7 +20,7 @@
 
 ## Acceptance Criteria
 
-## Story
+## Story  -  Scott
 ### Creating a story
 
 ### Editing a story
@@ -30,7 +30,7 @@
 ### Delete a story
 
 
-## Comments on a story
+## Comments on a story  -  ??
 ### Creating comments on a story
 
 ### Editing comments on a story
@@ -40,7 +40,7 @@
 ### Deleting comments on a story
 
 
-## Likes
+## Likes  -  Rhys
 ### Creating likes on a story
 
 ### Editing likes on a story
@@ -51,7 +51,7 @@
 ### Deleting likes on a story
 
 
-## User
+## User  -  Michael
 ### Creating a user profile
 
 ### Editing a user profile
@@ -61,7 +61,7 @@
 ### Delete a user profile
 
 
-## Followers/Following
+## Followers/Following  -  Dale
 ### Becoming a follower (CREATE)
 
 ### Viewing followers (GET)
