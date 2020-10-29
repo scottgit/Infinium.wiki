@@ -78,6 +78,13 @@ As a **logged in user**, I want to **edit my story**, so that I can **correct is
 ### Questions
   * Can I edit my story?
     * Yes, editing is really no different that creating. From a user perspective, ***the process is exactly the same.***
+  * How do I get into editing my story?
+    * For Drafts, either
+      * Click the title under "Your stories" or...
+      * Select the drop down on the notes under the title and "Edit draft"
+    * For Published, either
+      * Click the menu within the story itself and select "Edit story", or...
+      * From the "Your stories" listing, select the drop down on the notes under the title and "Edit story"
 
 ### Acceptance Criteria
   1. TODO
@@ -86,7 +93,14 @@ As a **logged in user**, I want to **edit my story**, so that I can **correct is
 As a **user**, I want to **see a list of stories available for reading**, so that I can **choose one to read**.
 
 ### Questions
-  * TODO
+  * Where do I find a list of stories to read?
+    * On the home page (whether logged in or not)
+  * Can I see a list of new stories?
+    * Sort of&mdash;a list toward the bottom of the home page offers a selection of recently published stories, but that is not the entirety of what has been published recently.
+  * Can I see a list of highlighted stories?
+    * Yes, on the home page, at the top, is a single, larger highlighted story and four other smaller highlighted stories.
+  * Can I see a list of trending stories?
+    * Yes, on the home page there is a trending section just after the highlights.
 
 ### Acceptance Criteria
   1. TODO
@@ -95,16 +109,38 @@ As a **user**, I want to **see a list of stories available for reading**, so tha
 As a **logged in user**, I want to **see a list of my stories, both drafts and published**, so that I can **choose to edit them**.
 
 ### Questions
-  * TODO
+  * How do I find a list of my stories?
+    * Under your profile, click the "Stories" link to see "Your Stories"
+  * Are both my in progress and published stories available in the list?
+    * Yes, there are two tabs, one for each of "Drafts" and "Published" available on the listing
+  * How do I get to my stories?
+    * Clicking on the title will send you to the story, either a Draft to continue editing or a Published story to read.
+  * Can I tell how many stories I have as drafts and published?
+    * Yes, there is a number count if it is more than zero next to the "Drafts" and "Published" tabs
+  * Is any date data tracked on my list?
+    * Yes, Drafts have a "last saved" date/time and Published have a published date.
+  * Is there a word count available for my stories?
+    * Yes, below the title, after the date/time, a word count can be found.
 
 ### Acceptance Criteria
   1. TODO
 
 ## Read one story
-As a **user**, I want to **see a single story**, so that I can **read it**.
+As a **user**, I want to **see a single story**, so that I can **read and interact with it**.
 
 ### Questions
-  * TODO
+  * How do I get to a story to read?
+    * Click on the title of the story in a listing, or if it has a picture in the listing with it, you can click on that also.
+  * Does the story indicate a read time?
+    * Yes, an estimated read time is given
+  * Does the story indicate a publication date?
+    * Yes, a publication date is given
+  * Does the story indicate the author?
+    * Yes, the author's name is given, which is a link to that author's public profile
+  * How can I interact with the story?
+    * You can leave a comment
+    * You can give it likes
+    * You can follow the author
 
 ### Acceptance Criteria
   1. TODO
@@ -113,11 +149,17 @@ As a **user**, I want to **see a single story**, so that I can **read it**.
 As a **logged in user**, I want to **delete my story**, so that I can **exercise my rights to my content**.
 
 ### Questions
-  * TODO
+  * How do I delete a published story?
+    * For Drafts, either
+      * In "Your stories" listing, select the drop down on the notes under the title and "Delete draft"
+    * For Published, either
+      * Click the menu within the story itself and select "Delete story", or...
+      * From the "Your stories" listing, select the drop down on the notes under the title and "Delete story"
+  * Will the story be immediately deleted?
+    * A confirmation dialog box will pop up to confirm the deletion or allow a cancellation; if confirmed, the story is immediately deleted.
 
 ### Acceptance Criteria
   1. TODO
-
 
 ***
 # Comments on a story  -  ??
