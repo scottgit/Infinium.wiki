@@ -37,6 +37,13 @@ As a **logged in user**, I want to **write a story**, so that I can **demonstrat
   * What is *required* of a new story?
     * A Title (1-100 characters)&mdash;however, if no title is explicitly given, then the first sentence (up to 100 characters) becomes the title automatically, which if too long, is truncated at a space prior to the 100 mark with an ellipsis trailing.
     * A Story (0+ characters)
+  * Can I put images in my story?
+    * Yes, a '+' button beside the story opens a menu that allows for
+      * Inserting images from your computer
+      * Inserting images hosted on a website
+      * Inserting video
+      * Inserting an embed object
+      * Inserting a story section break (three dots centered)
   * Do I need to save my story?
     * Your story is automatically saved as a draft very soon after every edit, so no need to explicitly save it.
     * This draft will already be assigned a pre-publication, hexadecimal number (the url will look like `/p/<someLongHexNumber>/edit`) that serves as a unique identifier until publication
@@ -57,20 +64,36 @@ As a **logged in user**, I want to **write a story**, so that I can **demonstrat
   * Can I cancel my publication?
     * Yes, you can cancel from scheduling of the publication (and return back to immediate publication screen) and...
     * You can cancel from the verification screen with the 'X' to close in the top right, and...
-    * You can navigate to your stories listing and delete from either the "Drafts" or the "Published" stories
+    * You can choose to follow the "Delete my story" story
 
 ### Acceptance Criteria
-  1. **Given** that I'm logged-in as a user and
+  1.  **Given** that I'm logged-in as a user and
       * **When** I click on the "New Story" link in my profile ***OR*** the "Write a story" button at the top of my story listings
       * **Then** I am directed to the `/new-story` page, capable of writing and publishing my story.
-  2. **When** I attempt to publish without writing anything
+  1.  **When** I type (or paste) my story
+      * **Then** I see the response in the header every time it saves, which is almost after every few seconds, and
+      * **Then** the "Publish" button becomes solid and active
+  1.  **When** I am composing my story
+      * **Then** I am able to navigate my cursor within the title or story body to position it as needed, and
+      * **Then** I can choose to insert pictures and graphics within the story.
+      * **Then** I can choose to delete elements and words from the story.
+  1.  **When** I attempt to publish without writing anything
       * **Then** "Oops, did you mean to write something so short? Please write more and try publishing again." message appears.
-  3.  **When** I publish for the first time
-      * **Then** I am prompted to fill out some additional profile information
-      * **And** I am required to set a unique user subdomain name `https://unqiue-sub-name.medium.com/`
-  4.  **When** I publish any story
-      * **Then** it gets put under my subdomain, with the title hyphen separated, and the original draft number appended to the end, e.g. `https://unqiue-sub-name.medium.com/my-cool-title-b4f523ac7`
-  5. TODO (more criteria to still write...)
+  1.  **When** I select to publish my story
+      * **Then** I have the option to set a header image, tweak my title, add a subtitle, and either "Publish now" or "Schedule for later".
+      * **Then** I have the option to close the publication box with the 'X' in the upper right corner.
+  1.  **When** I choose to "Publish now"
+      * **Then** my story gets immediately published
+  1.  **When** I choose to "Schedule for later"
+      * **Then** I am able to select the date/time and
+      * **Then** I am able to select "Schedule to publish"
+  1.  **When** I publish for the first time
+      * **Then** I am prompted to fill out some additional profile information if it wasn't already and
+      * **Then** I am required to set a unique user subdomain name `https://unqiue-sub-name.medium.com/`
+  1.  **When** I publish any story
+      * **Then** it gets put under my subdomain, with the title hyphen separated, and
+      * **Then** the original draft number is appended to the end to create teh final URL, e.g. `https://unqiue-sub-name.medium.com/my-cool-title-b4f523ac7`
+
 
 ## Edit a story
 As a **logged in user**, I want to **edit my story**, so that I can **correct issues with my original writing**.
@@ -87,7 +110,13 @@ As a **logged in user**, I want to **edit my story**, so that I can **correct is
       * From the "Your stories" listing, select the drop down on the notes under the title and "Edit story"
 
 ### Acceptance Criteria
-  1. TODO
+  1.  **Given** that I have already logged-in and have either begun writing a story or have previously written stories.
+      * **When** I navigate to my "Your stories" page
+      * **Then** I can click on the title of a Draft story, or
+      * **Then** I can click on the dropdown menu below either a Draft or Published story and choose "Edit [Draft or Story]" and
+      * **Then** I am taken to the same editor screen as when I first wrote the story.
+  1.  **When** I navigate to my Published story page
+      * **Then** I can click a dropdown menu and choose "Edit Story" to also be take to the same story editor as when I first wrote the story.
 
 ## See a list of stories
 As a **user**, I want to **see a list of stories available for reading**, so that I can **choose one to read**.
@@ -103,7 +132,13 @@ As a **user**, I want to **see a list of stories available for reading**, so tha
     * Yes, on the home page there is a trending section just after the highlights.
 
 ### Acceptance Criteria
-  1. TODO
+  1.  **Given** that I am on the home page
+      * **When** logged-in or not,
+      * **Then** I am able to see various listings of stories to read.
+  1.  **When** I scroll the page
+      * **Then** I see highlighted stories at the top
+      * **Then** I see trending stories next
+      * **Then** I see a general listing of some recent stories in decending publication date order below
 
 ## See a list of my stories
 As a **logged in user**, I want to **see a list of my stories, both drafts and published**, so that I can **choose to edit them**.
@@ -145,7 +180,7 @@ As a **user**, I want to **see a single story**, so that I can **read and intera
 ### Acceptance Criteria
   1. TODO
 
-## Delete a story
+## Delete my story
 As a **logged in user**, I want to **delete my story**, so that I can **exercise my rights to my content**.
 
 ### Questions
