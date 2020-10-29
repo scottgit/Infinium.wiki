@@ -208,15 +208,52 @@ As a **logged in user**, I want to **delete my story**, so that I can **exercise
 
 ***
 # Likes  -  Rhys
-### Creating likes on a story
+## Creating likes on a story
+As a **logged in user**, I want to be able to **click on a 'like' icon a number of times, up unto a certain limit**, so that I can **provide feedback to the writer as to my level of enjoyment whilst reading their story**. 
 
-### Editing likes on a story
-   * Max 50 claps, change amount
+### Questions 
+  * How am I able to gain access to the 'like' button?
+    * The 'like' button will be affixed to the bottom of the story for viewing and interaction. 
+  * How can I interact with the 'like' button?
+    * I will be able to press the 'like' button to generate a 'like'.
+  * How many times can I click the 'like' button to create a 'like'?
+    * The 'like' button will have a maximum number of likes of 50.
+
+### Acceptance Criteria 
+  * Given that I am a logged-in user, when I navigate to a user story, I will be able to access the 'like' button for that particular story. 
+    * When I click on the button, I will be able to create a 'like', up to a maximum of 50 likes to show my enjoyment level whilst reading the story.
+ 
+### Editing (adding & removing) likes on a story
+   As a **logged in user**, I want to be able to **add more clicks on a 'like' icon sometime after I did it the first time, up unto a certain limit**, so that I can **provide updated feedback to the writer as to my level of enjoyment whilst reading their story**. 
+
+### Questions 
+  * Will the 'like' button for the particular story have in memory the previous time(s) I clicked on the button?
+    * The 'like' button will recognise the user if they have previously clicked the button. They will still have a maximum
+      of 50 likes in total, and their previous 'likes' given will be accounted for in that total.  
+  * Can I remove the number of likes I previously gave to the 'like' button?
+    * Unsure. This needs to be further investigated. If so, the minimum number would be reset to 0 if all likes were removed
+      by the user. 
+
+### Acceptance Criteria 
+  * Given that I am a logged-in user, when I revisit a user story, I will be able to edit the number of 'likes' given for that particular story. 
+    * When I click on the button, I will be able to add more 'likes' to the previous amount of likes I had given. I will also 
+    be able to remove the number of likes previously given(???). 
 
 ### Viewing likes on a story (GET)
+   As a **logged in user**, I want to be able to **view the 'like' button**, so that I can **see how popular a story is based on
+   the number of 'likes' other users have given said story**. 
 
-### Deleting likes on a story
+### Questions 
+  * Will the 'like' button for the particular story provide a number on the same page as the associated story?
+    * The 'like' button will be affixed to the story and show the number of 'likes' it has accumulated.
+  * Will the 'like' button dynamically update as other users view and react to the story? 
+    * The 'like' button is expected to provide updated number of 'likes' as other users interact with it, which is shown in real time on the user's page.   
 
+### Acceptance Criteria 
+  * Given that I am a logged-in user, when I go to the page of a user story, I will be able to view the number of 'likes' given for that particular story. 
+    * The number of 'likes' will continue to update as people interact with the button and shown this on my page. 
+
+  As a **unauthorized user**, I want to be able to **view the 'like' button**, so that I can **see how popular a story is based on the number of 'likes' other users have given said story**. I will have all the same levels of functionality as a logged in user when it comes to viewing. In other words, the number of likes that a particular story has will be able to be viewed by anyone. 
 ***
 # User  -  Michael
 ### Creating a user account (CREATE)
