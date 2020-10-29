@@ -16,11 +16,52 @@
 * Should this story include allowing a user to reset their password?
    * Not yet, maybe, possibly if we have time
 * Should logging in use session-based or use token-based authentication?
-   * Token-based authentication
+   * Session-based authentication 
 
 ## Acceptance Criteria
+1. Given that I'm a logged-out user and
+   * When I'm on the /login route
+   * Then there will be a login form with an email and password field and a "Login" button to submit the form.
+When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
+Then at the top of the form, I will see a red message Invalid Login :( please try again.
+When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
+Then at the top of the form, I will see a red message Invalid Login :( please try again.
+When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
+Then I will be redirected to the homepage at the / route.
+Given that I am a logged-in user
+When I refresh the homepage at the / route
+Then I will still be logged in
+Given that I am a logged-out user
+When I try to navigate to the homepage at the / route
+Then I will be redirected to the /login route
 
-***
+************
+Signup
+As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Bluebird.
+
+Questions
+Will the user enter a username and an email address to signup?
+Will we confirm their password during signup?
+What routes should we use for signup?
+Where should the user be redirected after signup?
+Will we allow OAuth authentication via a third party?
+What happens if the user with the username or email already exists?
+What happens if the user enters the wrong password confirmation?
+Acceptance Criteria
+Given that I'm a user who has not signed up yet and
+When I'm on the /signup route
+Then there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
+When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
+Then at the top of the form, I will see a red message User with that email or username already exists.
+When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
+Then at the top of the form, I will see a red message Password must be at least 6 characters long.
+When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
+Then I will be redirected to the homepage at the / route.
+Given that I am a user that just signed up
+When I refresh the homepage at the / route
+Then I will still be logged in
+
+*********
 # Stories &mdash; Scott
 ## Write a story
 As a **logged in user**, I want to **write a story**, so that I can **demonstrate my imagination to the world**.
@@ -33,7 +74,7 @@ As a **logged in user**, I want to **write a story**, so that I can **demonstrat
     * A Title at the top with a faded placeholder saying "Title"
     * A Story area below the title with a faded placeholder saying "Tell your story..."
     * A Publish button in the upper *right* nav (but to the *left* of other elements), faded until something is written
-    * A note in the upper *left* nav saying "Draft in <user name>" and to the *right* of that the state of the story ("Saving..." or "Saved")
+    * A note in the upper *left* nav saying "Draft in [user name]" and to the *right* of that the state of the story ("Saving..." or "Saved")
   * What is *required* of a new story?
     * A Title (1-100 characters)&mdash;however, if no title is explicitly given, then the first sentence (up to 100 characters) becomes the title automatically, which if too long, is truncated at a space prior to the 100 mark with an ellipsis trailing.
     * A Story (0+ characters)
