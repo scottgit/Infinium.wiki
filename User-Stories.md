@@ -61,11 +61,11 @@
 ### Delete a user profile
 
 
-##Followers/Following - Dale
-###Becoming a follower (CREATE)
+## Followers/Following - Dale
+### Becoming a follower (CREATE)
 **As an authorized user, I want to be able to become a follower of people I like, so I can see their stories and interact with their page**
 
-##Questions
+## Questions
 
 - How will the user follow a person?
   - User will click on the Follow button which will turn into Following
@@ -75,7 +75,7 @@
 - What routes should we use for a user page?
   - User pages should use a `${user}.medium.com` route
 
-##Acceptance criteria
+## Acceptance criteria
 
 - When I try to follow a person
   - Then the Follow button will change from Follow to Following
@@ -86,30 +86,30 @@
   - When I'm on the `${user}.medium.com` page
   - Then I will see their personal profile picture and recent stories
 
-###Viewing followers (GET)
+### Viewing followers (GET)
 **As an authorized user, I want to be able to view my followers so I can see their stories and interact with their page**
 
-##Questions
+## Questions
 
 - How will the user view their followers?
   - Not sure this can be done, still trying to find out
 - How will the user view other people's followers?
   - A user can see the number of followers of another user but not who is following
 
-##Acceptance criteria
+## Acceptance criteria
 
 - When I try to view my followers
   - Then I'm not sure where I need to go
 - When I try to view other people's followers
   - Then I can only see the amount of followers on the other user's page
 
-###Viewing who I follow (GET)
+### Viewing who I follow (GET)
 
 - Following feed
 
 **As an authorized user I want to be able to view who I am following so I can see their stories and have them appear in my homepage feed**
 
-##Questions
+## Questions
 
 - How will the user view who they're following?
   - The profile page has a number of following but not a who
@@ -119,7 +119,7 @@
   - A user can go to the "Latest from Following" and click on a picture
   - Users with new stories will be placed at the top left corner of the following
 
-##Acceptance criteria
+## Acceptance criteria
 
 - When I try to view who I'm following
   - Then I go to my profile page to see how many people I'm following, although not who
@@ -129,11 +129,11 @@
   - Then I go to my home page and look at "Latest from Following"
     - Then in this section the people with the newest articles appear in the top left corner
 
-###Unfollowing (DELETE)
+### Unfollowing (DELETE)
 
 **As an authorized user, I want to be able to unfollow who I am following so I can view and interact with contact more in line with my current interests**
 
-##Questions
+## Questions
 
 - How will the user unfollow someone?
   - A user can unfollow someone at the top of a news article of someone they are following
@@ -142,7 +142,7 @@
   - The following count in their personal profile decreases
   - The user they are following dissapears from their "Latest from Following" and their "Customize your ineterests" section at `/me/following/people`
 
-##Acceptance criteria
+## Acceptance criteria
 
 - When I try to unfollow someone
   - Then I go to my profile page and click unfollow or click unfollow at the top of one of their published stories
