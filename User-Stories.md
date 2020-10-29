@@ -20,16 +20,106 @@
 
 ## Acceptance Criteria
 
-# Story  -  Scott
-### Creating a story
+***
+# Stories &mdash; Scott
+## Write a story
+As a **logged in user**, I want to **write a story**, so that I can **demonstrate my imagination to the world**.
 
-### Editing a story
+### Questions
+  * How do I access writing a story?
+    * A link under user profile for "New Story" to `/new-story` gets you there, and...
+    * A "Write a story" button at the top of "Your Stories" page gets you there.
+  * What does the story composition page look like?
+    * A Title at the top with a faded placeholder saying "Title"
+    * A Story area below the title with a faded placeholder saying "Tell your story..."
+    * A Publish button in the upper *right* nav (but to the *left* of other elements), faded until something is written
+    * A note in the upper *left* nav saying "Draft in <user name>" and to the *right* of that the state of the story ("Saving..." or "Saved")
+  * What is *required* of a new story?
+    * A Title (1-100 characters)&mdash;however, if no title is explicitly given, then the first sentence (up to 100 characters) becomes the title automatically, which if too long, is truncated at a space prior to the 100 mark with an ellipsis trailing.
+    * A Story (0+ characters)
+  * Do I need to save my story?
+    * Your story is automatically saved as a draft very soon after every edit, so no need to explicitly save it.
+    * This draft will already be assigned a pre-publication, hexadecimal number (the url will look like `/p/<someLongHexNumber>/edit`) that serves as a unique identifier until publication
+  * How do I publish my story?
+    * Press the "Publish" button at the top of the story creation page
+  * Does the story get published immediately?
+    * No, there is an intermediary page to verify publication and set some optional additions.
+  * What are the options for the story?
+    * A Picture at the top
+    * A Preview subtitle
+    * POSSIBLE BONUS: A Tag for a category
+  * So how do I actually get my story to publish?
+    * At the bottom of the verification/options page, another "Publish now" button actually publishes it immediately.
+  * Can I save the publication for later?
+    * Yes, you can click the link next to the "Publish now" button that says "Schedule for later" that allows you to set a time within 5 minutes of which the story will publish
+    * Set a time for the publication
+    * Then press the "Schedule to publish"
+  * Can I cancel my publication?
+    * Yes, you can cancel from scheduling of the publication (and return back to immediate publication screen) and...
+    * You can cancel from the verification screen with the 'X' to close in the top right, and...
+    * You can navigate to your stories listing and delete from either the "Drafts" or the "Published" stories
 
-### Get a story
+### Acceptance Criteria
+  1. **Given** that I'm logged-in as a user and
+      * **When** I click on the "New Story" link in my profile ***OR*** the "Write a story" button at the top of my story listings
+      * **Then** I am directed to the `/new-story` page, capable of writing and publishing my story.
+  2. **When** I attempt to publish without writing anything
+      * **Then** "Oops, did you mean to write something so short? Please write more and try publishing again." message appears.
+  3.  **When** I publish for the first time
+      * **Then** I am prompted to fill out some additional profile information
+      * **And** I am required to set a unique user subdomain name `https://unqiue-sub-name.medium.com/`
+  4.  **When** I publish any story
+      * **Then** it gets put under my subdomain, with the title hyphen separated, and the original draft number appended to the end, e.g. `https://unqiue-sub-name.medium.com/my-cool-title-b4f523ac7`
+  5. TODO (more criteria to still write...)
 
-### Delete a story
+## Edit a story
+As a **logged in user**, I want to **edit my story**, so that I can **correct issues with my original writing**.
+
+### Questions
+  * Can I edit my story?
+    * Yes, editing is really no different that creating. From a user perspective, ***the process is exactly the same.***
+
+### Acceptance Criteria
+  1. TODO
+
+## See a list of stories
+As a **user**, I want to **see a list of stories available for reading**, so that I can **choose one to read**.
+
+### Questions
+  * TODO
+
+### Acceptance Criteria
+  1. TODO
+
+## See a list of my stories
+As a **logged in user**, I want to **see a list of my stories, both drafts and published**, so that I can **choose to edit them**.
+
+### Questions
+  * TODO
+
+### Acceptance Criteria
+  1. TODO
+
+## Read one story
+As a **user**, I want to **see a single story**, so that I can **read it**.
+
+### Questions
+  * TODO
+
+### Acceptance Criteria
+  1. TODO
+
+## Delete a story
+As a **logged in user**, I want to **delete my story**, so that I can **exercise my rights to my content**.
+
+### Questions
+  * TODO
+
+### Acceptance Criteria
+  1. TODO
 
 
+***
 # Comments on a story  -  ??
 ### Creating comments on a story
 
@@ -39,7 +129,7 @@
 
 ### Deleting comments on a story
 
-
+***
 # Likes  -  Rhys
 ### Creating likes on a story
 
@@ -50,7 +140,7 @@
 
 ### Deleting likes on a story
 
-
+***
 # User  -  Michael
 ### Creating a user profile
 
@@ -60,7 +150,7 @@
 
 ### Delete a user profile
 
-
+***
 # Followers/Following - Dale
 ### Becoming a follower (CREATE)
 **As an authorized user, I want to be able to become a follower of people I like, so I can see their stories and interact with their page**
