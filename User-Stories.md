@@ -238,10 +238,13 @@ As a **logged in user**, I want to **delete my story**, so that I can **exercise
 
 -When a user clicks the 'Create account' button
  -a pop up menu will appear requesting the required info, this will not be a link redirecting us to another page but rather a pop up on the same page
+
 -after a user creates a profile
  -they will be redirected to their homepage and an 'profile' link will become accessible in our header that will have multiple links to edit their profile
+
 -after clicking the "profile' page in the header
  -a user will be able to sign out of their account, edit their profile, create a new story, and view all of their stories
+
 
 ### Editing a user profile
 
