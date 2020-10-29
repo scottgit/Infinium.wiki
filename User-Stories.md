@@ -219,7 +219,29 @@ As a **logged in user**, I want to **delete my story**, so that I can **exercise
 
 ***
 # User  -  Michael
-### Creating a user profile
+
+### Creating a user account (CREATE)
+**As an unauthorized user, I want to create an account with Infinium so, as an authorized user, I would be able to edit, view, or delete my own profile.
+
+## Questions
+
+-What information will need to be provided in order to create an account?
+ -they will be prompted to provide: first name, last name, desired username, email address, and a password
+-Where will the unauthorized user have the ability to create an account? 
+ -Our homepage will have a 'create account' link which will prompt the user for their required information
+-What will happen after a user creates a profile?
+ -after a user creates a profile, they will be redirected to their homepage of stories
+-How will users who created profiles be able to sign in? 
+ -already authorized users will be provided a sign in button separate to the create user button and there will be a link to the sign in page from the create user link
+
+## Acceptance Criteria 
+
+-When a user clicks the 'Create account' button
+ -a pop up menu will appear requesting the required info, this will not be a link redirecting us to another page but rather a pop up on the same page
+-after a user creates a profile
+ -they will be redirected to their homepage and an 'profile' link will become accessible in our header that will have multiple links to edit their profile
+-after clicking the "profile' page in the header
+ -a user will be able to sign out of their account, edit their profile, create a new story, and view all of their stories
 
 ### Editing a user profile
 
