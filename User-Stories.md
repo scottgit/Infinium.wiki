@@ -20,7 +20,7 @@
 
 ## Acceptance Criteria
 
-## Story  -  Scott
+# Story  -  Scott
 ### Creating a story
 
 ### Editing a story
@@ -30,7 +30,7 @@
 ### Delete a story
 
 
-## Comments on a story  -  ??
+# Comments on a story  -  ??
 ### Creating comments on a story
 
 ### Editing comments on a story
@@ -40,7 +40,7 @@
 ### Deleting comments on a story
 
 
-## Likes  -  Rhys
+# Likes  -  Rhys
 ### Creating likes on a story
 
 ### Editing likes on a story
@@ -51,7 +51,7 @@
 ### Deleting likes on a story
 
 
-## User  -  Michael
+# User  -  Michael
 ### Creating a user profile
 
 ### Editing a user profile
@@ -61,7 +61,7 @@
 ### Delete a user profile
 
 
-## Followers/Following - Dale
+# Followers/Following - Dale
 ### Becoming a follower (CREATE)
 **As an authorized user, I want to be able to become a follower of people I like, so I can see their stories and interact with their page**
 
