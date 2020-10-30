@@ -128,10 +128,8 @@ As a **logged in user**, I want to **write a story**, so that I can **demonstrat
   1.  **When** I choose to "Schedule for later"
       * **Then** I am able to select the date/time and
       * **Then** I am able to select "Schedule to publish"
-  1.  **When** I publish any story **(QUESTION: simplify this to `https://infinium.com/users/:id/stories/:id` ?)**
-      * **Then** my unique username is associated to the story URL  `https://infinium.com/unique-username/`
-      * **Then** appended with the title hyphen separated, `https://infinium.com/unique-username/my-cool-title`
-      * **Then** the original draft number is appended to the end to create the final URL, `https://infinium.com/unique-username/my-cool-title-b4f523ac7`
+  1.  **When** I publish any story
+      * **Then** my story URL is  `https://infinium.com/users/:id/stories/:id`
 
 
 ## Edit a story
