@@ -45,7 +45,6 @@
 - Sequelize `hasMany` `Comments` association
 
 ## Story Comments table 
-**QUESTION**: Do we want to make comments an unlimited `text` field, or rather a `string` with a reasonably high limit (255 or 510)?
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
