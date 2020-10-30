@@ -258,14 +258,83 @@ As a **logged in user**, I want to **delete my story**, so that I can **exercise
      * **Then** the story is immediately removed and is irreversibly destroyed.
 
 ***
-# Comments on a story  -  ??
-### Creating comments on a story
+# Comments on a story  -  Rhys
+## Viewing comments for a story (GET)
+As a **logged in user**, I want to be able to **view the comment's section**, so that I can **view the other people's comments, responses to my own comments, to create new comments, to delete previous comments made by myself, or to edit previous comments made by myself**. 
+### Questions 
+  * How am I able to view the comments section? 
+    * There are two ways in which you can access the comments section for a particular story
+      1. You can click on a particular story. The comment icon will be affixed to the bottom of the story, next to the 'like' icon. It will also be 
+          available on the left-side nav bar.  
+      2. You can click on another user to be redirected to a page to view all stories written by that user. A section of each of this user's stories is 
+          presented on this page, with a comment icon affixed at the bottom of each story section. 
+  * How can I interact with the comment button?
+    * You will be able to press the comment button. This will automatically redirect you to the page of the story that that comment button belongs to. When the user story has loaded, a comment section will slide into view from the right-side of the page. 
+  * Will the comment section dynamically update as other users view and react to the story? 
+    * The comment section is expected to update in real-time when other users leave comments or respond to previous comments    
 
-### Editing comments on a story
+### Acceptance Criteria 
+  * **Given** that I am a logged-in user 
+    * When I go to the page of a user or I am on the home page, I will be able to view the comment icon and associated number of comments for that story 
+    * When I click on the comment icon for a particular story, I will be able to view the comments section
+        * Then I will be able to interact with other users or the composer of the story by commenting 
+    * When I am browsing on Infinium
+        * Then the number of comments as well as the comment section itself will continue to update as other users leave comments of their own
 
-### Getting comments on a story
+## Creating comments in a story comment section (POST)
+As a **logged in user**, I want to be able to navigate to a user story, to be able to **click on the comments icon**, and **provide a comment or response to another comment**. 
 
-### Deleting comments on a story
+### Questions 
+  * How can I create a comment?
+    * Once you have navigated to a particular comments section, you will have the ability to create your own comment by typing into the text section provided at the top of the comments. Once satisfied with your comment, you will have two buttons at the bottom of the text field which you can click to either cancel the comment or to publish the comment. 
+  * How will I respond to a comment?
+    * If there is another user comment, that comment will have it's own associated comment icon. You will be able to click on that comment icon to 
+      respond to that specific comment.   
+
+### Acceptance Criteria 
+  * **Given** that I am a logged-in user 
+    * When I click on the comment icon and I am navigated to the story comment section
+        * Then I will be able to begin writing my own comment
+        * Then when I am satisfied with what I have written in my comment, I will have the option to publish my comment or cancel it
+    * When I click on the comment icon associated with another user's comment 
+        * Then I will be redirected to another page that will display this coment 
+        * Then I will need to click on the comment icon to be able to create a response to that user's comment 
+        * Then when I am satisfied with what I have written in my comment, I will have the option to pubish my comment or cancel it    
+ 
+## Editing comments in a story comment section (PUT)
+As a **logged in user**, I want to be able to **edit my comment I had previously written**, so that I can **adjust the intent or meaning of my message for whatever reason**. 
+
+### Questions 
+  * How will I edit a previous comment?
+    * Once you have navigated to the comment's section where you previously left a comment, you have the option to edit or delete the comment. By clicking on the 'Edit this response' option, you will be presented with a text field that has your original text to edit. You will not be able to remove all text by choosing this option.   
+  * How do I save my changes made to a comment?
+    * After you are satisfied wih your edits, you click the 'Update' button affixed to the bottom of the text field. Otherwise, you can click the 'Cancel' button to cancel all edits and keep the original message intact. 
+  * Can I easily navigate back to my previous comments? 
+    * Unsure. It would be assumed that when someone else responds to your comment, you would receive a notification to which you could follow to said 
+      comment. Otherwise, it seems dependent on you remembering which story you left a comment on.   
+
+### Acceptance Criteria 
+  * **Given** that I am a logged-in user 
+    * When I revisit a user story by either self-navigtion or through a notification, I will be able to edit my comment
+        *Then I will make the necessary changes in the text field, and either publish my update or completely cancel what I was about to edit. 
+
+## Deleting comments in a story comment section (PUT)
+As a **logged in user**, I want to be able to **delete my comment I had previously written**, so that I can **completely remove it from the given comments section**. 
+
+### Questions 
+  * How will I delete a previous comment?
+    * Once you have navigated to the comment's section where you previously left a comment, you have the option to edit or delete the comment. By clicking on the 'Delete' option, you will be presented with a final question from Infinium to confirm whether or not you would like to follow through and delete your comment. 
+  * Once I have chosen the 'Delete' option, can I cancel deleting the comment, thereby returning myself to the comment section screen?
+    * Yes. As stated, if you decide that you do not wish to delete the comment, you can cancel your original delete command and return back to the 
+      comments section screen.  
+  * Is there any kept record of deleted comments? 
+    * No. Once a comment is deleted, it is removed completely from the website. 
+
+### Acceptance Criteria 
+  * **Given** that I am a logged-in user 
+    * When I revisit a user story by either self-navigtion or through a notification, I will be able to delete my comment
+        *Then I will make the decision to either follow through and confirm the deletion of the comment 
+        *Then I will return to the original comment section 
 
 ***
 # Likes  -  Rhys
