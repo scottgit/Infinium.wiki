@@ -318,6 +318,7 @@ As a **logged in user**, I want to be able to **click on a 'like' icon a number 
 
   As a **unauthorized user**, I want to be able to **view the 'like' button**, so that I can **see how popular a story is based on the number of 'likes' other users have given said story**. I will have all the same levels of functionality as a logged in user when it comes to viewing. In other words, the number of likes that a particular story has will be able to be viewed by anyone. 
 ***
+
 # User  -  Michael
 ### Creating a user account (CREATE)
 **As an unauthorized user, I want to create an account with Infinium so, as an authorized user, I would be able to edit, view, or delete my own profile.
