@@ -293,7 +293,7 @@ As a **logged in user**, I want to be able to **click on a 'like' button a numbe
     * Then I will be able to access the 'like' button for that particular story 
     * When I click on the button, I will be able to create a 'like', up to a maximum of 50 likes to show my enjoyment level whilst reading the story.
  
-### Editing likes on a story (PUT)
+## Editing likes on a story (PUT)
 As a **logged in user**, I want to be able to **edit the number of 'likes' I had previously given sometime after I did it the first time, up until a certain limit**, so that I can **provide updated feedback to the composer of this particular story as to my level of enjoyment whilst reading their story**. 
 
 ### Questions 
@@ -309,7 +309,7 @@ As a **logged in user**, I want to be able to **edit the number of 'likes' I had
     * When I revisit a user story, I will be able to edit the number of 'likes' given for that particular story. 
     * When I click on the button, I will be able to add more 'likes' to the previous amount of 'likes' I had given. 
 
-### Viewing likes on a story (GET)
+## Viewing likes on a story (GET)
 As a **logged in user**, I want to be able to **view the 'like' button**, so that I can **see how popular a story is based on
 the number of 'likes' other users have given said story**. 
 
