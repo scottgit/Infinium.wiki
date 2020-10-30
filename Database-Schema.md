@@ -45,7 +45,6 @@
 - Sequelize `hasMany` `Comments` association
 
 ## Story Comments table 
-**TODO**: Decide on future expansion; only need "Story" in table name if we plan to implement comments on comments
 **QUESTION**: Do we want to make comments an unlimited `text` field, or rather a `string` with a reasonably high limit (255 or 510)?
 
 | **column name** | **data type** | **details**           |
@@ -59,12 +58,10 @@
 
 - `userId` references `Users` table
 - `storyId` references `Stories` table
-- Sequelize `hasMany` `Likes` association (**QUESTION**: I know Dale had this association, but my question is: Do we want to do likes on comments or just stories? Maybe bonus? (and would be a different Likes table I believe)
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Stories` association
 
 ## Story Likes table
-**TODO**: Decide on future expansion; only need "Story" in table name if we plan to implement likes on comments
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
