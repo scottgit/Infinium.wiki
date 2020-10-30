@@ -302,12 +302,13 @@ As a **logged in user**, I want to be able to **edit the number of 'likes' I had
       black) to communicate that it has previously been clicked. Once you begin clicking again, the number of 'likes' will continue incrementing by one 
       from the previous amount of clicks you had given.  
   * Can I remove the number of likes I previously gave to the 'like' button?
-    * No. You can only add 'likes' up until a maximum number of 50 likes.  
-
+    * Yes. You have the option to reset the number of 'likes' you previously gave to the story back to 0. Irrespective of how many 'likes' you previously   
+      gave, the number will reset to 0. You can remove your 'likes' given by clicking on an icon to the right that pops-out a menu for editing 'likes'. 
 ### Acceptance Criteria 
   * **Given** that I am a logged-in user 
     * When I revisit a user story, I will be able to edit the number of 'likes' given for that particular story. 
-    * When I click on the button, I will be able to add more 'likes' to the previous amount of 'likes' I had given. 
+    * When I click on the button, I will be able to add more 'likes' to the previous amount of 'likes' I had given. Alternatively, I will be able to 
+      remove all 'likes' I had previously given. 
 
 ## Viewing likes on a story (GET)
 As a **logged in user**, I want to be able to **view the 'like' button**, so that I can **see how popular a story is based on
