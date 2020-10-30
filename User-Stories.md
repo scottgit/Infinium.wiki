@@ -390,9 +390,30 @@ As a **user**, I want to be able to **view the 'like' button**, so that I can **
 ## Acceptance Criteria
 * When I click on my profile 
    * All of the information such as stories, followers, following, responses, and likes will be displayed
+* when I click on an individual story
+   * The user will be rerouted to a page displaying just that individual story and its related likes and comments 
 
 
 ### Delete a user profile
+
+**As an authorized user, when I click the delete account button, my user information and profile will be deleted
+
+## Questions
+
+* Where will the delete button be located?
+   * The delete button will be listed at the bottom of our 'update information' page along side the update info button which would be used if the user wanted to make any changed
+* Will there be any precautions used top prevent unwanted deletions? 
+   * after hitting the 'delete account' button, the user will be prompted to enter in their password and be provided a pop up informing them the deleting is permanent in order to fully delete their account
+
+## Acceptance Criteria
+
+* When I navigate into the 'edit info' page
+   * The user will be provided an 'update info' button and a 'delete user profile' button
+*after I click the delete user profile button
+   * I will be prompted to provide my password and made aware that this deletion is permanent
+* after I confirm my password to delete my account
+   * all of my user information will be wiped from the database and other users will no longer be able to interact with my content such as stories and comments 
+
 
 ***
 # Followers/Following - Dale
