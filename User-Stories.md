@@ -343,23 +343,23 @@ As a **logged in user**, I want to be able to **click on a 'like' icon a number 
 * after clicking the "profile' page in the header
    * a user will be able to sign out of their account, edit their profile, create a new story, and view all of their stories
 
-### Editing a user profile 
+### Editing a user profile (UPDATE)
 ** as an authorized user, I want to navigate to the "edit profile" page so I can then alter my profile information 
 
 ## Questions
 
-*Where will the navigation link to edit profile be provided?
-   *The link will be part of a drop down menu that will be opened when clicking on the users profile icon in the top right of the home screen
-*What information will be able to be altered when the user is editing their information?
-   *The user will be able to change their email, name, username and password
-*Will there need to be some sort of confirmation before completing this change?
-   *After changing the desired information, in order to confirm the changed the user will be prompted to provide their password 
+* Where will the navigation link to edit profile be provided?
+   * The link will be part of a drop down menu that will be opened when clicking on the users profile icon in the top right of the home screen
+* What information will be able to be altered when the user is editing their information?
+   * The user will be able to change their email, name, username and password
+* Will there need to be some sort of confirmation before completing this change?
+   * After changing the desired information, in order to confirm the changed the user will be prompted to provide their password 
 
 ## Acceptance Criteria 
 
-*When a user clicks their profile icon
-   *the drop down menu will appear with the edit profile navigation
-*After filling out the desired changes in the edit profile link and confirming their password
+* When a user clicks their profile icon
+   * the drop down menu will appear with the edit profile navigation
+* After filling out the desired changes in the edit profile link and confirming their password
    * (with correct password) The user will be navigated back to their stories profile with a pop up stating that their changes have been made
    * (with incorrect password) The confirm password button will turn red asking to re-enter the correct password
 
