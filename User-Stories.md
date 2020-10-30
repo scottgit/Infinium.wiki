@@ -76,25 +76,20 @@ As a **logged in user**, I want to **write a story**, so that I can **demonstrat
     * A Publish button in the upper *right* nav (but to the *left* of other elements), faded until something is written
     * A note in the upper *left* nav saying "Draft in [user name]" and to the *right* of that the state of the story ("Saving..." or "Saved")
   * What is *required* of a new story?
-    * A Title (1-100 characters)&mdash;however, if no title is explicitly given, then the first sentence (up to 100 characters) becomes the title automatically, which if too long, is truncated at a space prior to the 100 mark with an ellipsis trailing.
-    * A Story (0+ characters)
+    * A Title (1-100 characters)
+    * A Story (100+ characters)
   * Can I put images in my story?
-    * Yes, a '+' button beside the story opens a menu that allows for
-      * Inserting images from your computer
-      * Inserting images hosted on a website
-      * Inserting video
-      * Inserting an embed object
-      * Inserting a story section break (three dots centered)
+    * One image for the header can be linked to from an available cross-site platform (done in the options afterwards)
   * Do I need to save my story?
     * Your story is automatically saved as a draft very soon after every edit, so no need to explicitly save it.
-    * This draft will already be assigned a pre-publication, hexadecimal number (the url will look like `/p/<someLongHexNumber>/edit`) that serves as a unique identifier until publication
+    * This draft will already be assigned a pre-publication, hexadecimal number (the url will look like `/p/<someLongHexNumber>/edit`) that serves as a unique identifier both before and after publication
   * How do I publish my story?
     * Press the "Publish" button at the top of the story creation page
   * Does the story get published immediately?
     * No, there is an intermediary page to verify publication and set some optional additions.
   * What are the options for the story?
     * A Picture at the top
-    * A Preview subtitle
+    * An optional subtitle
     * POSSIBLE BONUS: A Tag for a category
   * So how do I actually get my story to publish?
     * At the bottom of the verification/options page, another "Publish now" button actually publishes it immediately.
@@ -103,23 +98,22 @@ As a **logged in user**, I want to **write a story**, so that I can **demonstrat
     * Set a time for the publication
     * Then press the "Schedule to publish"
   * Can I cancel my publication?
-    * Yes, you can cancel from scheduling of the publication (and return back to immediate publication screen) and...
-    * You can cancel from the verification screen with the 'X' to close in the top right, and...
-    * You can choose to follow the "Delete my story" story
+    * Yes, you can (1) cancel from scheduling of the publication (and return back to immediate publication screen) and...
+    * You can (2) cancel from the verification screen with the 'X' to close in the top right, and...
+    * You can (3) choose to "Delete my story" (which is another story...)
 
 ### Acceptance Criteria
   1.  **Given** that I'm logged-in as a user and
       * **When** I click on the "New Story" link in my profile ***OR*** the "Write a story" button at the top of my story listings
       * **Then** I am directed to the `/new-story` page, capable of writing and publishing my story.
   1.  **When** I type (or paste) my story
-      * **Then** I see the response in the header every time it saves, which is almost after every few seconds, and
+      * **Then** I see the response in the header every time it saves, which is after every few seconds, and
       * **Then** the "Publish" button becomes solid and active
   1.  **When** I am composing my story
       * **Then** I am able to navigate my cursor within the title or story body to position it as needed, and
-      * **Then** I can choose to insert pictures and graphics within the story.
-      * **Then** I can choose to delete elements and words from the story.
+      * **Then** I can choose to delete words from the story.
   1.  **When** I attempt to publish without writing anything
-      * **Then** "Oops, did you mean to write something so short? Please write more and try publishing again." message appears.
+      * **Then** an error message appears, "Oops, did you mean to write something so short? Please write more and try publishing again."
   1.  **When** I select to publish my story
       * **Then** I have the option to set a header image, tweak my title, add a subtitle, and either "Publish now" or "Schedule for later".
       * **Then** I have the option to close the publication box with the 'X' in the upper right corner.
@@ -130,10 +124,10 @@ As a **logged in user**, I want to **write a story**, so that I can **demonstrat
       * **Then** I am able to select "Schedule to publish"
   1.  **When** I publish for the first time
       * **Then** I am prompted to fill out some additional profile information if it wasn't already and
-      * **Then** I am required to set a unique user subdomain name `https://unqiue-sub-name.medium.com/`
+      * **Then** I am required to set a unique publication name  `https://medium.com/unique-publication-name/`
   1.  **When** I publish any story
-      * **Then** it gets put under my subdomain, with the title hyphen separated, and
-      * **Then** the original draft number is appended to the end to create teh final URL, e.g. `https://unqiue-sub-name.medium.com/my-cool-title-b4f523ac7`
+      * **Then** it gets put under my publication name, with the title hyphen separated, and
+      * **Then** the original draft number is appended to the end to create the final URL, e.g. `https://medium.com/unique-publication-name/my-cool-title-b4f523ac7`
 
 
 ## Edit a story
@@ -173,7 +167,7 @@ As a **user**, I want to **see a list of stories available for reading**, so tha
     * Yes, on the home page there is a trending section just after the highlights.
 
 ### Acceptance Criteria
-  1.  **Given** that I am on the home page
+  1.  **Given** that I am on the home page `/`
       * **When** logged-in or not,
       * **Then** I am able to see various listings of stories to read.
   1.  **When** I scroll the page
@@ -199,7 +193,11 @@ As a **logged in user**, I want to **see a list of my stories, both drafts and p
     * Yes, below the title, after the date/time, a word count can be found.
 
 ### Acceptance Criteria
-  1. TODO
+  1. **Given** that I am logged-in
+     * **When** I go to my profile area and click on "Stories" to
+     * **Then** go to a "Your stories" page at `/me/stories/drafts` or `/me/stories/public` (tabs on the page put me on one or the other; default is `public` if stories are published, else `drafts`)
+  1. **When** I am on the "Your stories" page,
+     * **Then** it shows the list of stories, and how many of each type I have, and when those stories were last published or, for drafts, last saved.
 
 ## Read one story
 As a **user**, I want to **see a single story**, so that I can **read and interact with it**.
@@ -214,12 +212,24 @@ As a **user**, I want to **see a single story**, so that I can **read and intera
   * Does the story indicate the author?
     * Yes, the author's name is given, which is a link to that author's public profile
   * How can I interact with the story?
-    * You can leave a comment
-    * You can give it likes
-    * You can follow the author
+    * If you log in, you can leave a comment
+    * If you log in, you can give it likes
+    * If you log in, you can follow the author
 
 ### Acceptance Criteria
-  1. TODO
+  1.  **Given** that I am viewing a list of stories available to read,
+      * **When** I click on a title or image associated with that story
+      * **Then** I am taken to that story's page to read
+  1.  **When** I am on the story's page
+      * **Then** I can see the read time estimate, and
+      * **Then** I can see the publication date, and
+      * **Then** I can see the author's name and avatar
+      * **Then** I can read comments
+      * **Then** I can see likes
+  1.  **When** I am logged in,
+      * **Then** I can leave a comment, and
+      * **Then** I can add likes, and
+      * **Then** I can choose to follow the author
 
 ## Delete my story
 As a **logged in user**, I want to **delete my story**, so that I can **exercise my rights to my content**.
@@ -235,7 +245,13 @@ As a **logged in user**, I want to **delete my story**, so that I can **exercise
     * A confirmation dialog box will pop up to confirm the deletion or allow a cancellation; if confirmed, the story is immediately deleted.
 
 ### Acceptance Criteria
-  1. TODO
+  1. **Given** that I have a story either published or in progress,
+     * **When** I am on my "Your stories" page **OR** I am on a published story's page
+     * **Then** I can click on available dropdown menus to choose a "Delete" option.
+  1. **When** I press a "Delete" option,
+     * **Then** a confirmation dialog appears to confirm my choice to delete.
+  1. **When** I have confirmed my choice to delete,
+     * **Then** the story is immediately removed and is irreversably destroyed.
 
 ***
 # Comments on a story  -  ??
