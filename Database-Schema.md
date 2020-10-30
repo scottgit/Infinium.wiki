@@ -14,7 +14,7 @@
 - Sequelize `hasMany` `Stories` association
 - Sequelize `hasMany` `Likes` association
 - Sequelize `hasMany` `Comments` association
-- Sequelize `belongsToMany` `Users` associations through `Followers`, e.g. (**TODO**: Need to double check the correct foreign/other key relation is set with the correct "as" alias concept)
+- Sequelize `belongsToMany` `Users` associations through `Followers`; NOTE: foreignKey should point to the "id" of the "User" being examined for the relationship, so (1) for_following_ someone else, "I" (my id) is the `foreignKey` and in that relation is in the `followerId` position on the `Followers` table, while who I am following is the `otherKey` set to that user's `userId`, then (2) for who is a _follower_ of "me" (my id), again, is the `foreignKey` and in that relation is in the `userId` position on the `Followers` table, while who is my follower is the `otherKey` and has their id in the `followerId` position of the table. Here is the example layout of that relation:
   ```
   Users.belongsToMany(models.Users, {through: Followers, as: "following", foreignKey: "followerId", otherKey: "userId"});
   Users.belongsToMany(models.Users, {through: Followers, as: "followers", foreignKey: "userId", otherKey: "followerId"});
