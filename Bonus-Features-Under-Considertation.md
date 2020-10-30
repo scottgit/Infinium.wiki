@@ -1,3 +1,4 @@
-### 1. Topics/Categories
-### 2. Bookmarks
-### 3. Comments on Comments
+### * Topics/Categories
+### * Bookmarks
+### * Comments on Comments
+### * Likes on Comments
