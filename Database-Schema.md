@@ -3,25 +3,35 @@
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
 | `id`             | integer       | not null, primary key |
-| `username`       | string        | not null, unique      |
-| `email`          | string        | not null, unique      |
-| `hashedPassword` | string        | not null              |
+| `username`       | string(50)    | not null, unique      |
+| `email`          | string(50)    | not null, unique      |
+| `hashedPassword` | binary string | not null              |
 | `createdAt`      | datetime      | not null              |
 | `updatedAt`      | datetime      | not null              |
 
 - unique index on `username`
 - unique index on `email`
-- Sequelize `hasMany` `Followers` association
+- Sequelize `hasMany` `Stories` association
+- Sequelize `hasMany` `Likes` association
+- Sequelize `hasMany` `Comments` association
+- Sequelize `belongsToMany` `Users` associations through `Followers`, e.g. (**TODO**: Need to double check the correct foreign/other key relation is set with the correct "as" alias concept)
+  ```
+  Users.belongsToMany(models.Users, {through: Followers, as: "following", foreignKey: "followerId", otherKey: "userId"});
+  Users.belongsToMany(models.Users, {through: Followers, as: "followers", foreignKey: "userId", otherKey: "followerId"});
+  ```
+
 
 ## Stories table
 
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
 | `id`             | integer       | not null, primary key |
-| `draft`          | text          |                       |
-| `publishedStory` | text          | not null              |
-| `title`          | string        | not null              |
+| `draft`          | text          |(null after published) |
+| `publishedStory` | text          |(null until published) |
+| `title`          | string(100)   | not null              |
+| `subtitle`       | string(100)   |                       |
 | `userId`         | integer       | not null, foreign key |
+| `publishAfter`   | datetime      |                       |
 | `createdAt`      | datetime      | not null              |
 | `updatedAt`      | datetime      | not null              |
 
@@ -30,12 +40,13 @@
 - Sequelize `hasMany` `Likes` association
 - Sequelize `hasMany` `Comments` association
 
-## Comments table
+## Story Comments table (**TODO**: Decide on future expansion; only need "Story" if we plan to implement comments on comments)
+**QUESTION**: Do we want to make comments an unlimited `text` field, or rather a `string` with a reasonably high limit (255 or 510)?
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
-| `commentStory`  | text          | not null              |
+| `comment`       | text          | not null              |
 | `storyId`       | integer       | not null, foreign key |
 | `userId`        | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
@@ -43,16 +54,16 @@
 
 - `userId` references `Users` table
 - `storyId` references `Stories` table
-- Sequelize `hasMany` `Likes` association
-- Sequelize `hasMany` `Comments` association
+- Sequelize `hasMany` `Likes` association (**QUESTION**: I know Dale had this association, but my question is: Do we want to do likes on comments or just stories? Maybe bonus? (and would be a different Likes table I believe)
+- Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Stories` association
 
-## Likes table
+## Story Likes table
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
-| `likesCount`    | integer       |                       |
+| `likesCount`    | integer       | min=0, max=50         |
 | `storyId`       | integer       | not null, foreign key |
 | `userId`        | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
@@ -61,7 +72,7 @@
 - `userId` references `Users` table
 - `storyId` references `Stories` table
 - Sequelize `belongsTo` `Stories` association
-- Sequelize `belongsTo` `Comments` association
+- Sequelize `belongsTo` `Users` association
 
 ## Followers table
 
@@ -75,4 +86,4 @@
 
 - `userId` references `Users` table
 - `followerId` references `Users` table
-- Sequelize `belongsTo` `Users` association
+- Sequelize: As a join table, this actually has no associations itself, but uses associations for the table(s) involved (so in this case Users only, see code posted in users)
