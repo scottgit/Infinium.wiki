@@ -18,12 +18,12 @@
       * Social media links
    * Home page lists latest and top stories
    * All people can read stories
-### 4. Comments on Stories
+### 4. Story Comments
    * Logged in users can create, edit, delete comments
 ### 5. Followers
    * Follow writers
    * Feed for followed writers
-### 6. Likes
+### 6. Story Likes
    * Logged in users can like stories
    * Stories display a like count
 ### 7. Production README
