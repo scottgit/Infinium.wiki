@@ -124,10 +124,10 @@ As a **logged in user**, I want to **write a story**, so that I can **demonstrat
       * **Then** I am able to select "Schedule to publish"
   1.  **When** I publish for the first time
       * **Then** I am prompted to fill out some additional profile information if it wasn't already and
-      * **Then** I am required to set a unique publication name  `https://medium.com/unique-publication-name/`
+      * **Then** I am required to set a unique publication name  `https://infinium.com/unique-publication-name/`
   1.  **When** I publish any story
       * **Then** it gets put under my publication name, with the title hyphen separated, and
-      * **Then** the original draft number is appended to the end to create the final URL, e.g. `https://medium.com/unique-publication-name/my-cool-title-b4f523ac7`
+      * **Then** the original draft number is appended to the end to create the final URL, e.g. `https://infinium.com/unique-publication-name/my-cool-title-b4f523ac7`
 
 
 ## Edit a story
@@ -173,7 +173,7 @@ As a **user**, I want to **see a list of stories available for reading**, so tha
   1.  **When** I scroll the page
       * **Then** I see highlighted stories at the top
       * **Then** I see trending stories next
-      * **Then** I see a general listing of some recent stories in decending publication date order below
+      * **Then** I see a general listing of some recent stories in descending publication date order below
 
 ## See a list of my stories
 As a **logged in user**, I want to **see a list of my stories, both drafts and published**, so that I can **choose to edit them**.
@@ -251,7 +251,7 @@ As a **logged in user**, I want to **delete my story**, so that I can **exercise
   1. **When** I press a "Delete" option,
      * **Then** a confirmation dialog appears to confirm my choice to delete.
   1. **When** I have confirmed my choice to delete,
-     * **Then** the story is immediately removed and is irreversably destroyed.
+     * **Then** the story is immediately removed and is irreversibly destroyed.
 
 ***
 # Comments on a story  -  ??
