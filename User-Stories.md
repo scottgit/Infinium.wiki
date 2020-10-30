@@ -366,6 +366,20 @@ As a **logged in user**, I want to be able to **click on a 'like' icon a number 
 
 ### Getting a user profile
 
+**As an authorized user, when I click the "my profile" page, I will be redirected to my personal page 
+
+## Questions
+
+* Where will the my profile link be?
+   * it will be under the drop down menu available on the top right of the homepage
+* What will consist of a users profile?
+  *  A profile will contain a users stories, followers, following, responses, and likes 
+
+## Acceptance Criteria
+* When I click on my profile 
+   * All of the information such as stories, followers, following, responses, and likes will be displayed
+
+
 ### Delete a user profile
 
 ***
