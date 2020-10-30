@@ -26,7 +26,20 @@
 ### 6. Story Likes
    * Logged in users can like stories
    * Stories display a like count
-### 7. Production README
+### 7. Misc
+   * Splash/landing page
+   * About link
+   * Favicon
+   * Clear out any console.logs/errors
+### 8. Production README
+   * Brief explanation of what the app is and does
+   * How to start development environment
+   * Technologies used
+   * Link to live site
+   * Link to Wiki docs
+   * Discussion of two features that show off the team's technical abilities
+   * Discussion of both challenges faced and the way the team solved them
+   * Code snippets to highlight the best code
 
 [Bonus Features](https://github.com/scottgit/Infinium/wiki/Bonus-Features-Under-Considertation)
   
