@@ -30,7 +30,7 @@
    * Splash/landing page
    * About link
    * Favicon
-   * Clear out any console.logs/errors
+   * Clear out any publicly readable console.logs/errors
 ### 8. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
