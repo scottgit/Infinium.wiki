@@ -1,4 +1,4 @@
-## Users
+## Users table
 
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
