@@ -50,7 +50,7 @@
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
-| `comment`       | text          | not null              |
+| `comment`       | string(255)   | not null              |
 | `storyId`       | integer       | not null, foreign key |
 | `userId`        | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
