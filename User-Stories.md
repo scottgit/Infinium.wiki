@@ -88,7 +88,7 @@ As a **logged in user**, I want to **write a story**, so that I can **demonstrat
     * One image for the header can be linked to from an available cross-site platform (done in the options afterwards)
   * Do I need to save my story?
     * Your story is automatically saved as a draft very soon after every edit, so no need to explicitly save it.
-    * This draft will already be assigned a pre-publication, hexadecimal number (the url will look like `/p/<someLongHexNumber>/edit`) that serves as a unique identifier both before and after publication
+    * This draft will already be assigned a pre-publication, hexadecimal number (the url will look like `/users/<userId>/stories/<hexNumberId>/draft`) that serves as a unique identifier both before and after publication
   * How do I publish my story?
     * Press the "Publish" button at the top of the story creation page
   * Does the story get published immediately?
