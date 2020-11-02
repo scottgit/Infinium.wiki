@@ -34,6 +34,7 @@
 | `publishedStory` | text          |(null until published) |
 | `title`          | string(100)   | not null              |
 | `subtitle`       | string(100)   |                       |
+| `imageLink`      | string(255)   |                       |
 | `userId`         | integer       | not null, foreign key |
 | `publishAfter`   | datetime      |                       |
 | `createdAt`      | datetime      | not null              |
