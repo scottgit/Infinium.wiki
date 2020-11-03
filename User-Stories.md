@@ -316,7 +316,7 @@ As a **logged in user**, I want to be able to **edit my comment I had previously
     * When I revisit a user story by either self-navigtion or through a notification, I will be able to edit my comment
         *Then I will make the necessary changes in the text field, and either publish my update or completely cancel what I was about to edit. 
 
-## Deleting comments in a story comment section (PUT)
+## Deleting comments in a story comment section (DELETE)
 As a **logged in user**, I want to be able to **delete my comment I had previously written**, so that I can **completely remove it from the given comments section**. 
 
 ### Questions 
