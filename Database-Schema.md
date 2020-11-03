@@ -31,7 +31,7 @@
 | ---------------- | ------------- | --------------------- |
 | `id`             | integer       | not null, primary key |
 | `draft`          | text          |(null after published) |
-| `publishedStory` | text          |(null until published) |
+| `published`      | text          |(null until published) |
 | `title`          | string(100)   | not null              |
 | `subtitle`       | string(100)   |                       |
 | `imageLink`      | string(255)   |                       |
