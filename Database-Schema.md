@@ -14,6 +14,7 @@
 - Sequelize `hasMany` `Stories` association
 - Sequelize `hasMany` `Likes` association
 - Sequelize `hasMany` `Comments` association
+- Sequelize `hasOne` `Sessions` association
 - Sequelize `belongsToMany` `Users` associations through `Followers`; NOTE: `foreignKey` should point to the `id` of the perspective of the `User` _being examined for the relationship_, so 
 
    1\. for _following_ someone else, "I" (my `id`) is the `foreignKey` and in that relation is in the `followerId` position on the `Followers` table, while who I am following is the `otherKey` set to that other user's `userId`, then
@@ -90,3 +91,19 @@
 - `userId` references `Users` table
 - `followerId` references `Users` table
 - Sequelize: As a join table, this actually has no associations itself, but uses associations for the table(s) involved (so in this case Users only, see code posted in users)
+
+## Session table
+
+| **column name** | **data type** | **details**           |
+| --------------- | ------------- | --------------------- |
+| `id`            | integer       | not null, primary key |
+| `userId`        | integer       | not null, foreign key |
+| `history`       | integer       | not null              |
+| `expire`        | timestamp     | not null              |
+| `createdAt`     | datetime      | not null              |
+| `updatedAt`     | datetime      | not null              |
+
+- `userId` references `Users` table
+- Sequelize `belongsTo` `Users` association
+
+
