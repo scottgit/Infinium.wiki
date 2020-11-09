@@ -6,9 +6,12 @@
 | `username`       | string(50)    | not null, unique      |
 | `email`          | string(50)    | not null, unique      |
 | `hashedPassword` | binary string | not null              |
+| `avatar`         | string(255)   |                       |
+| `description`    | string(255)   |                       |
 | `createdAt`      | datetime      | not null              |
 | `updatedAt`      | datetime      | not null              |
 
+- both `avatar` and `description` are designed for future expansion of the user profile to set their own picture and brief "about"
 - unique index on `username`
 - unique index on `email`
 - Sequelize `hasMany` `Stories` association
@@ -40,6 +43,7 @@
 | `createdAt`      | datetime      | not null              |
 | `updatedAt`      | datetime      | not null              |
 
+- `publishAfter` is reserved for future expansion to set a date/time for a story to publish in the future
 - `userId` references `Users` table
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Likes` association
