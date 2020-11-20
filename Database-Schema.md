@@ -1,4 +1,4 @@
-## Users table (Helper/Helpee)
+## Users table
 
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
@@ -28,34 +28,12 @@
   ```
 
 
-## Stories table
-
-| **column name**  | **data type** | **details**           |
-| ---------------- | ------------- | --------------------- |
-| `id`             | integer       | not null, primary key |
-| `draft`          | text          |(null after published) |
-| `published`      | text          |(null until published) |
-| `title`          | string(100)   | not null              |
-| `subtitle`       | string(100)   |                       |
-| `imageLink`      | string(255)   |                       |
-| `userId`         | integer       | not null, foreign key |
-| `publishAfter`   | datetime      |                       |
-| `createdAt`      | datetime      | not null              |
-| `updatedAt`      | datetime      | not null              |
-
-- `publishAfter` is reserved for future expansion to set a date/time for a story to publish in the future
-- `userId` references `Users` table
-- Sequelize `belongsTo` `Users` association
-- Sequelize `hasMany` `Likes` association
-- Sequelize `hasMany` `Comments` association
-
-
-## Helper Testimony table (Review/Ratings)
+## Story Likes table
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
-| `comment`       | string(255)   | not null              |
+| `likesCount`    | integer       | min=0, max=50         |
 | `storyId`       | integer       | not null, foreign key |
 | `userId`        | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
@@ -63,8 +41,23 @@
 
 - `userId` references `Users` table
 - `storyId` references `Stories` table
-- Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Stories` association
+- Sequelize `belongsTo` `Users` association
+
+## Followers table
+
+| **column name** | **data type** | **details**           |
+| --------------- | ------------- | --------------------- |
+| `id`            | integer       | not null, primary key |
+| `userId`        | integer       | not null, foreign key |
+| `followerId`    | integer       | not null, foreign key |
+| `createdAt`     | datetime      | not null              |
+| `updatedAt`     | datetime      | not null              |
+
+- `userId` references `Users` table
+- `followerId` references `Users` table
+- Sequelize: As a join table, this actually has no associations itself, but uses associations for the table(s) involved (so in this case Users only, see code posted in users)
+
 
 
 ## Helper/Helpee ratings table
