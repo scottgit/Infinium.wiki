@@ -47,7 +47,6 @@
 - Sequelize `belongsTo` `Users` association
 
 
-
 ## Story Likes table
 
 | **column name** | **data type** | **details**           |
@@ -64,12 +63,13 @@
 - Sequelize `belongsTo` `Stories` association
 - Sequelize `belongsTo` `Users` association
 
+
 ## Comments table
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
-| `commentStory`  | text          | not null              |
+| `comment`       | string(255)   | not null              |
 | `storyId`       | integer       | not null, foreign key |
 | `userId`        | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
