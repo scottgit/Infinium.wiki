@@ -32,16 +32,18 @@
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
 | `id`             | integer       | not null, primary key |
-| `draft`          | text          |                       |
 | `publishedStory` | text          | not null              |
-| `title`          | string        | not null              |
+| `title`          | string(100)   | not null              |
+| `subtitle`       | string(100)   |                       |
+| `draft`          | text          |                       |
+| `published`      | text          |                       |
+| `publishedAfter` | datetime      |                       |
+| `imageLink`      | string(255)   |                       |
 | `userId`         | integer       | not null, foreign key |
 | `createdAt`      | datetime      | not null              |
 | `updatedAt`      | datetime      | not null              |
 
 - `userId` references `Users` table
-- `storyId` references `Stories` table
-- Sequelize `belongsTo` `Stories` association
 - Sequelize `belongsTo` `Users` association
 
 
