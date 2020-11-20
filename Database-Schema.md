@@ -1,4 +1,4 @@
-## Users table
+## Users table (Helper/Helpee)
 
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
@@ -49,7 +49,8 @@
 - Sequelize `hasMany` `Likes` association
 - Sequelize `hasMany` `Comments` association
 
-## Story Comments table 
+
+## Helper Testimony table (Review/Ratings)
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
@@ -65,23 +66,8 @@
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Stories` association
 
-## Story Likes table
 
-| **column name** | **data type** | **details**           |
-| --------------- | ------------- | --------------------- |
-| `id`            | integer       | not null, primary key |
-| `likesCount`    | integer       | min=0, max=50         |
-| `storyId`       | integer       | not null, foreign key |
-| `userId`        | integer       | not null, foreign key |
-| `createdAt`     | datetime      | not null              |
-| `updatedAt`     | datetime      | not null              |
-
-- `userId` references `Users` table
-- `storyId` references `Stories` table
-- Sequelize `belongsTo` `Stories` association
-- Sequelize `belongsTo` `Users` association
-
-## Followers table
+## Helper/Helpee ratings table
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
