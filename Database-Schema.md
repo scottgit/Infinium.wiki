@@ -27,6 +27,24 @@
   Users.belongsToMany(models.Users, {through: Followers, as: "followers", foreignKey: "userId", otherKey: "followerId"});
   ```
 
+## Stories table
+
+| **column name**  | **data type** | **details**           |
+| ---------------- | ------------- | --------------------- |
+| `id`             | integer       | not null, primary key |
+| `draft`          | text          |                       |
+| `publishedStory` | text          | not null              |
+| `title`          | string        | not null              |
+| `userId`         | integer       | not null, foreign key |
+| `createdAt`      | datetime      | not null              |
+| `updatedAt`      | datetime      | not null              |
+
+- `userId` references `Users` table
+- `storyId` references `Stories` table
+- Sequelize `belongsTo` `Stories` association
+- Sequelize `belongsTo` `Users` association
+
+
 
 ## Story Likes table
 
@@ -44,23 +62,25 @@
 - Sequelize `belongsTo` `Stories` association
 - Sequelize `belongsTo` `Users` association
 
-## Followers table
+## Comments table
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
+| `commentStory`  | text          | not null              |
+| `storyId`       | integer       | not null, foreign key |
 | `userId`        | integer       | not null, foreign key |
-| `followerId`    | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
 | `updatedAt`     | datetime      | not null              |
 
 - `userId` references `Users` table
-- `followerId` references `Users` table
-- Sequelize: As a join table, this actually has no associations itself, but uses associations for the table(s) involved (so in this case Users only, see code posted in users)
+- `storyId` references `Stories` table
+- Sequelize `hasMany` `Likes` association
+- Sequelize `hasMany` `Comments` association
+- Sequelize `belongsTo` `Stories` association
 
 
-
-## Helper/Helpee ratings table
+## Followers table
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
